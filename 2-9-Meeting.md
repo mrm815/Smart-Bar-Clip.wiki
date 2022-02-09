@@ -1,0 +1,1 @@
+Luis and I discussed our progress with each other and outstanding issues. We discussed breaking down the issues into manageable half hour to hour bits, better understanding git commands (pushing into github from the pi), and distinguishing between the different types of stubs that are expected. 
